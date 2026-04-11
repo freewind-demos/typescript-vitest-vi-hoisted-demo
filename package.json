@@ -1,0 +1,14 @@
+{
+  "name": "typescript-vitest-vi-hoisted-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:broken": "vitest run --config vitest.broken.config.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
